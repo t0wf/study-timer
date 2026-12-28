@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Study Timer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <header>
+      <h1 id="title">Study Timer</h1>
+      <button id="lang" class="link" type="button">العربية</button>
+    </header>
+
+    <div class="modes" role="group" id="modes">
+      <button class="mode active" data-mode="focus" type="button">Focus</button>
+      <button class="mode" data-mode="short" type="button">Short break</button>
+      <button class="mode" data-mode="long" type="button">Long break</button>
+    </div>
+
+    <p class="time" id="time">25:00</p>
+    <p class="hint" id="hint">Press space to start</p>
+
+    <div class="buttons">
+      <button id="start" class="primary" type="button">Start</button>
+      <button id="reset" type="button">Reset</button>
+    </div>
+
+    <p class="stats"><span id="done">0</span> <span id="doneLabel">sessions done today</span></p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -25,10 +25,6 @@ Open \`index.html\` in any browser. That is all.
 
 I wrote this to keep track of study sessions without installing an app. The timer uses \`setInterval\`, so a background tab can slow it down slightly; the count only moves when the tab is awake.
 
-## License
-
-MIT
-
 ## Android app
 
 There is a ready-to-install APK in this repo: [`StudyTimer-1.0.apk`](StudyTimer-1.0.apk).
@@ -38,3 +34,7 @@ There is a ready-to-install APK in this repo: [`StudyTimer-1.0.apk`](StudyTimer-
 3. Install and open.
 
 The phone build is the same `index.html`, `style.css` and `app.js` inside a small WebView shell, so it runs offline. The only change is the hint line, which says "Tap Start to begin" instead of "Press space to start".
+
+## License
+
+MIT
